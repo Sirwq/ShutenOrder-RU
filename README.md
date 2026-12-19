@@ -4,6 +4,10 @@
 
 Неофициальный перевод для **Steam, сборка 21994744**. Нужна установленная игра. Установщик работает без интернета и не требует отдельной установки Python.
 
+<a href="https://donatex.gg/donate/sirwq"><img src="https://raw.githubusercontent.com/Sirwq/ShutenOrder-RU/main/support.png" width="310" alt="Buy me a Codex subscription"></a>
+
+Русификатор бесплатный. Если хотите поддержать проект, донат поможет мне оплачивать подписку на Codex для исправлений и новых переводов.
+
 ![Титульный экран «Орден Сютэн»](screenshots/title.png)
 
 ## Как установить
