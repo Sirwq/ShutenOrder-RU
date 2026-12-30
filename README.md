@@ -1,6 +1,6 @@
 # Орден Сютэн · SHUTEN ORDER на русском
 
-[**Скачать русификатор 1.3.1**](https://github.com/Sirwq/ShutenOrder-RU/releases/download/v1.3.1/ShutenOrder-RU-Setup.exe) · [Как установить](#как-установить-или-обновить) · [Что нового](https://github.com/Sirwq/ShutenOrder-RU/releases/tag/v1.3.1) · [SHA-256](https://github.com/Sirwq/ShutenOrder-RU/releases/download/v1.3.1/SHA256.txt)
+[**Скачать стабильную версию 1.3.1**](https://github.com/Sirwq/ShutenOrder-RU/releases/download/v1.3.1/ShutenOrder-RU-Setup.exe) · [**Предварительная 1.4.4 с исправлениями диалогов**](https://github.com/Sirwq/ShutenOrder-RU/releases/tag/v1.4.4) · [Установка 1.3.1](#как-установить-или-обновить) · [SHA-256 для 1.3.1](https://github.com/Sirwq/ShutenOrder-RU/releases/download/v1.3.1/SHA256.txt)
 
 **Windows x64 · Steam · сборка 21994744**
 
@@ -8,7 +8,21 @@
 
 ![Орден Сютэн — русификатор для Steam](screenshots/banner.png)
 
-## Что изменилось в 1.3.1
+## Исправления диалогов в 1.4.4
+
+**[Скачать предварительную версию 1.4.4](https://github.com/Sirwq/ShutenOrder-RU/releases/download/v1.4.4/ShutenOrder-RU-Setup.exe)** · [Что изменилось](https://github.com/Sirwq/ShutenOrder-RU/releases/tag/v1.4.4) · [Инструкция для 1.4.4](https://github.com/Sirwq/ShutenOrder-RU/releases/download/v1.4.4/Install-RU.txt) · [SHA-256 для 1.4.4](https://github.com/Sirwq/ShutenOrder-RU/releases/download/v1.4.4/SHA256.txt)
+
+Исправили переносы в репликах у края экрана и в вариантах ответа. Длинные строки теперь лучше помещаются в истории диалогов и в окне Ноа. Подсказки в заданиях на время стали компактнее.
+
+Если у вас работает 1.4.2, закройте игру, сохраните копию папки `Save` за пределами папки игры и нажмите **«Обновить перевод»** в установщике 1.4.4. После установки выберите **English**.
+
+При **WinError 123** остановитесь. Сохраните файлы и журнал. До выяснения причины не повторяйте операцию и не запускайте восстановление.
+
+## Стабильная версия 1.3.1
+
+Дальше описана версия 1.3.1. Для предварительного выпуска используйте [инструкцию к версии 1.4.4](https://github.com/Sirwq/ShutenOrder-RU/releases/download/v1.4.4/QuickStart-RU.txt).
+
+### [Что изменилось в 1.3.1](https://github.com/Sirwq/ShutenOrder-RU/releases/tag/v1.3.1)
 
 В четырёх вступительных роликах изменили переносы в семи репликах, а в одном из них немного подняли надпись. Текст и время показа реплик сохранили. Проверили, что строки помещаются на экране при 1920×1080 и 1280×720.
 
